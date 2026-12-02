@@ -67,6 +67,7 @@ Maturity labels: Stable surface = maintained product or published protocol; Acti
 - AG-UI repository and examples: https://github.com/ag-ui-protocol/ag-ui
 - OpenAI Apps SDK examples: https://github.com/openai/openai-apps-sdk-examples
 - assistant-ui examples: https://github.com/assistant-ui/assistant-ui/tree/main/examples
+- Kite (kite.new) co-creator design canvas via hosted MCP: https://github.com/kitedotnew/kite-agent-plugins
 
 ## Selection checklist
 
