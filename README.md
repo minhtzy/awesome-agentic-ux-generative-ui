@@ -113,6 +113,7 @@ These are concrete places to see the ideas in action:
 - [AG-UI examples](https://github.com/ag-ui-protocol/ag-ui) — Agent events, state synchronization, and client integrations.
 - [OpenAI Apps SDK examples](https://github.com/openai/openai-apps-sdk-examples) — Tool-backed apps and components for ChatGPT hosts.
 - [assistant-ui examples](https://github.com/assistant-ui/assistant-ui/tree/main/examples) — React assistant surfaces and tool-result UI.
+- [Kite (kite.new)](https://github.com/kitedotnew/kite-agent-plugins) *(Active, hosted)* — Co-creator design canvas: an agent connected over hosted MCP (`https://kite.new/api/mcp`) creates and edits real layers in a shared file while people watch and edit the same canvas live (Text-to-Code style output: HTML/React/Tailwind export, Figma copy).
 
 When adding a demo, describe the user action and the visible state transition. Useful demo types include:
 
